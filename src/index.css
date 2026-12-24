@@ -1,0 +1,33 @@
+﻿:root, [data-theme="light"] {
+  --background: #F7F7F5;
+  --foreground: #111111;
+  --moon: 1;
+  --sun: 0;
+  --moon-turn: none;
+  --sun-turn: rotate(-35deg) scale(.65);
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --background: #101010;
+  --foreground: #F7F7F5;
+  --moon: 0;
+  --sun: 1;
+  --moon-turn: rotate(-35deg) scale(.65);
+  --sun-turn: none;
+  color-scheme: dark;
+}
+:root {
+  font-family: Gilroy, sans-serif;
+  color: var(--foreground);
+  background: var(--background);
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button { color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 1.5px solid currentColor; outline-offset: 5px; }
+
+
+
+

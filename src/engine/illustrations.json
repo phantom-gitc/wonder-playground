@@ -1,0 +1,2289 @@
+[
+  {
+    "id": "laptop",
+    "name": "Miniature laptop",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/laptop.webp",
+    "aspectRatio": 1.099,
+    "opticalScale": 1,
+    "collisionRadius": 0.359,
+    "collisionDimensions": [
+      0.75,
+      0.682
+    ],
+    "palette": [
+      "#3659DB",
+      "#AB98D9",
+      "#E9DDC8",
+      "#F3EBDA",
+      "#D98BA3",
+      "#F3D36B",
+      "#8DA66B",
+      "#8DBDE0",
+      "#263334",
+      "#E75C46"
+    ],
+    "priority": 1,
+    "flexibility": 0.28
+  },
+  {
+    "id": "desktop-monitor",
+    "name": "Retro desktop monitor",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/desktop-monitor.webp",
+    "aspectRatio": 0.94,
+    "opticalScale": 1,
+    "collisionRadius": 0.363,
+    "collisionDimensions": [
+      0.705,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#E9DDC8",
+      "#367A78",
+      "#8DA66B",
+      "#F3D36B",
+      "#D98BA3",
+      "#D3AC86"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "smartphone",
+    "name": "Modern smartphone",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/smartphone.webp",
+    "aspectRatio": 0.524,
+    "opticalScale": 1,
+    "collisionRadius": 0.301,
+    "collisionDimensions": [
+      0.393,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#263334",
+      "#3659DB",
+      "#8DA66B",
+      "#E9DDC8",
+      "#F3D36B",
+      "#8DBDE0",
+      "#D98BA3"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "tablet-stylus",
+    "name": "Tablet with stylus",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/tablet-stylus.webp",
+    "aspectRatio": 0.836,
+    "opticalScale": 1,
+    "collisionRadius": 0.349,
+    "collisionDimensions": [
+      0.627,
+      0.75
+    ],
+    "palette": [
+      "#8DBDE0",
+      "#263334",
+      "#E9DDC8",
+      "#AB98D9",
+      "#E75C46",
+      "#F3D36B",
+      "#8DA66B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "keyboard",
+    "name": "Mechanical keyboard",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/keyboard.webp",
+    "aspectRatio": 1.64,
+    "opticalScale": 1.1,
+    "collisionRadius": 0.316,
+    "collisionDimensions": [
+      0.75,
+      0.457
+    ],
+    "palette": [
+      "#8DA66B",
+      "#367A78",
+      "#AB98D9",
+      "#E9DDC8",
+      "#E75C46",
+      "#F3D36B",
+      "#D98BA3",
+      "#8DBDE0"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "mouse",
+    "name": "Wireless computer mouse",
+    "category": "technology",
+    "material": "fabric",
+    "path": "illustrations/technology/mouse.webp",
+    "aspectRatio": 1.033,
+    "opticalScale": 1,
+    "collisionRadius": 0.366,
+    "collisionDimensions": [
+      0.75,
+      0.726
+    ],
+    "palette": [
+      "#367A78",
+      "#8DA66B",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "headphones",
+    "name": "Over-ear headphones",
+    "category": "technology",
+    "material": "wool",
+    "path": "illustrations/technology/headphones.webp",
+    "aspectRatio": 0.993,
+    "opticalScale": 1,
+    "collisionRadius": 0.369,
+    "collisionDimensions": [
+      0.745,
+      0.75
+    ],
+    "palette": [
+      "#3659DB",
+      "#AB98D9",
+      "#A6B8BE",
+      "#E9DDC8",
+      "#E75C46"
+    ],
+    "priority": 1,
+    "flexibility": 0.91
+  },
+  {
+    "id": "earbuds",
+    "name": "Earbuds and charging case",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/earbuds.webp",
+    "aspectRatio": 1.458,
+    "opticalScale": 1,
+    "collisionRadius": 0.328,
+    "collisionDimensions": [
+      0.75,
+      0.514
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#AB98D9",
+      "#8DA66B",
+      "#367A78",
+      "#A6B8BE"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "smartwatch",
+    "name": "Smartwatch",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/smartwatch.webp",
+    "aspectRatio": 0.684,
+    "opticalScale": 1,
+    "collisionRadius": 0.328,
+    "collisionDimensions": [
+      0.513,
+      0.75
+    ],
+    "palette": [
+      "#D98BA3",
+      "#A6B8BE",
+      "#263334",
+      "#367A78",
+      "#8DA66B",
+      "#E9DDC8",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "game-controller",
+    "name": "Gaming controller",
+    "category": "technology",
+    "material": "clay",
+    "path": "illustrations/technology/game-controller.webp",
+    "aspectRatio": 1.42,
+    "opticalScale": 1,
+    "collisionRadius": 0.331,
+    "collisionDimensions": [
+      0.75,
+      0.528
+    ],
+    "palette": [
+      "#AB98D9",
+      "#3659DB",
+      "#263334",
+      "#E75C46",
+      "#8DBDE0",
+      "#F3D36B",
+      "#8DA66B",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "pencil",
+    "name": "Wooden pencil",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/pencil.webp",
+    "aspectRatio": 0.878,
+    "opticalScale": 1.16,
+    "collisionRadius": 0.355,
+    "collisionDimensions": [
+      0.658,
+      0.75
+    ],
+    "palette": [
+      "#F3D36B",
+      "#E9DDC8",
+      "#D3AC86",
+      "#263334",
+      "#A6B8BE",
+      "#D98BA3"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "fountain-pen",
+    "name": "Fountain pen",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/fountain-pen.webp",
+    "aspectRatio": 0.712,
+    "opticalScale": 1.14,
+    "collisionRadius": 0.332,
+    "collisionDimensions": [
+      0.534,
+      0.75
+    ],
+    "palette": [
+      "#367A78",
+      "#F3D36B",
+      "#A6B8BE",
+      "#263334"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "printing-pen",
+    "name": "3D printing pen",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/printing-pen.webp",
+    "aspectRatio": 0.716,
+    "opticalScale": 1,
+    "collisionRadius": 0.332,
+    "collisionDimensions": [
+      0.537,
+      0.75
+    ],
+    "palette": [
+      "#8DBDE0",
+      "#263334",
+      "#8DA66B",
+      "#F3D36B",
+      "#A6B8BE",
+      "#E9DDC8",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "paintbrush",
+    "name": "Artist’s paintbrush",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/paintbrush.webp",
+    "aspectRatio": 0.926,
+    "opticalScale": 1.1,
+    "collisionRadius": 0.361,
+    "collisionDimensions": [
+      0.695,
+      0.75
+    ],
+    "palette": [
+      "#367A78",
+      "#A6B8BE",
+      "#D3AC86",
+      "#E75C46",
+      "#845847"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "paint-palette",
+    "name": "Paint palette",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/paint-palette.webp",
+    "aspectRatio": 1.27,
+    "opticalScale": 1,
+    "collisionRadius": 0.343,
+    "collisionDimensions": [
+      0.75,
+      0.591
+    ],
+    "palette": [
+      "#D3AC86",
+      "#E9DDC8",
+      "#F3D36B",
+      "#E75C46",
+      "#D98BA3",
+      "#3659DB",
+      "#8DA66B",
+      "#8DBDE0"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "marker",
+    "name": "Colorful marker",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/marker.webp",
+    "aspectRatio": 1.277,
+    "opticalScale": 1.1,
+    "collisionRadius": 0.342,
+    "collisionDimensions": [
+      0.75,
+      0.587
+    ],
+    "palette": [
+      "#AB98D9",
+      "#3659DB",
+      "#E9DDC8",
+      "#E75C46",
+      "#263334",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "scissors",
+    "name": "Designer scissors",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/scissors.webp",
+    "aspectRatio": 0.697,
+    "opticalScale": 1,
+    "collisionRadius": 0.33,
+    "collisionDimensions": [
+      0.523,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#A6B8BE",
+      "#E9DDC8",
+      "#3659DB"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "ruler",
+    "name": "Architectural ruler",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/ruler.webp",
+    "aspectRatio": 2.489,
+    "opticalScale": 1.12,
+    "collisionRadius": 0.276,
+    "collisionDimensions": [
+      0.75,
+      0.301
+    ],
+    "palette": [
+      "#F3D36B",
+      "#845847",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "sketchbook",
+    "name": "Hardcover sketchbook",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/sketchbook.webp",
+    "aspectRatio": 0.781,
+    "opticalScale": 1,
+    "collisionRadius": 0.342,
+    "collisionDimensions": [
+      0.585,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#367A78",
+      "#8DA66B",
+      "#F3D36B",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "crayon",
+    "name": "Clay crayon",
+    "category": "creative-tools",
+    "material": "clay",
+    "path": "illustrations/creative-tools/crayon.webp",
+    "aspectRatio": 0.822,
+    "opticalScale": 1.1,
+    "collisionRadius": 0.348,
+    "collisionDimensions": [
+      0.617,
+      0.75
+    ],
+    "palette": [
+      "#3659DB",
+      "#E9DDC8",
+      "#AB98D9"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "table-lamp",
+    "name": "Table lamp",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/table-lamp.webp",
+    "aspectRatio": 0.704,
+    "opticalScale": 1,
+    "collisionRadius": 0.331,
+    "collisionDimensions": [
+      0.528,
+      0.75
+    ],
+    "palette": [
+      "#D98BA3",
+      "#E75C46",
+      "#D3AC86",
+      "#E9DDC8",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "chair",
+    "name": "Sculptural chair",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/chair.webp",
+    "aspectRatio": 0.711,
+    "opticalScale": 1,
+    "collisionRadius": 0.332,
+    "collisionDimensions": [
+      0.533,
+      0.75
+    ],
+    "palette": [
+      "#D98BA3",
+      "#E9DDC8",
+      "#E75C46",
+      "#D3AC86"
+    ],
+    "priority": 1,
+    "flexibility": 0.4
+  },
+  {
+    "id": "desk",
+    "name": "Wooden desk",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/desk.webp",
+    "aspectRatio": 1.213,
+    "opticalScale": 1,
+    "collisionRadius": 0.348,
+    "collisionDimensions": [
+      0.75,
+      0.618
+    ],
+    "palette": [
+      "#D3AC86",
+      "#845847",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "floor-lamp",
+    "name": "Floor lamp",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/floor-lamp.webp",
+    "aspectRatio": 0.697,
+    "opticalScale": 1.08,
+    "collisionRadius": 0.33,
+    "collisionDimensions": [
+      0.523,
+      0.75
+    ],
+    "palette": [
+      "#367A78",
+      "#D3AC86",
+      "#8DA66B",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "bookshelf",
+    "name": "Minimal bookshelf",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/bookshelf.webp",
+    "aspectRatio": 0.788,
+    "opticalScale": 1,
+    "collisionRadius": 0.343,
+    "collisionDimensions": [
+      0.591,
+      0.75
+    ],
+    "palette": [
+      "#D3AC86",
+      "#845847",
+      "#E75C46",
+      "#367A78",
+      "#E9DDC8",
+      "#3659DB",
+      "#8DA66B",
+      "#D98BA3",
+      "#AB98D9"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "stool",
+    "name": "Sculptural stool",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/stool.webp",
+    "aspectRatio": 0.815,
+    "opticalScale": 1,
+    "collisionRadius": 0.347,
+    "collisionDimensions": [
+      0.611,
+      0.75
+    ],
+    "palette": [
+      "#3659DB",
+      "#AB98D9",
+      "#E75C46",
+      "#D98BA3"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "wall-clock",
+    "name": "Retro wall clock",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/wall-clock.webp",
+    "aspectRatio": 0.958,
+    "opticalScale": 1,
+    "collisionRadius": 0.365,
+    "collisionDimensions": [
+      0.719,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#E9DDC8",
+      "#367A78",
+      "#263334",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "flower-vase",
+    "name": "Ceramic flower vase",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/flower-vase.webp",
+    "aspectRatio": 0.642,
+    "opticalScale": 1,
+    "collisionRadius": 0.321,
+    "collisionDimensions": [
+      0.482,
+      0.75
+    ],
+    "palette": [
+      "#8DBDE0",
+      "#367A78",
+      "#65824B",
+      "#8DA66B",
+      "#E9DDC8",
+      "#F3D36B",
+      "#D98BA3"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "beanbag",
+    "name": "Soft beanbag",
+    "category": "studio",
+    "material": "fabric",
+    "path": "illustrations/studio/beanbag.webp",
+    "aspectRatio": 1.051,
+    "opticalScale": 1,
+    "collisionRadius": 0.364,
+    "collisionDimensions": [
+      0.75,
+      0.714
+    ],
+    "palette": [
+      "#D98BA3",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "desk-fan",
+    "name": "Desk fan",
+    "category": "studio",
+    "material": "clay",
+    "path": "illustrations/studio/desk-fan.webp",
+    "aspectRatio": 0.724,
+    "opticalScale": 1,
+    "collisionRadius": 0.334,
+    "collisionDimensions": [
+      0.543,
+      0.75
+    ],
+    "palette": [
+      "#3659DB",
+      "#AB98D9",
+      "#E75C46",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "camera",
+    "name": "Clay camera",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/camera.webp",
+    "aspectRatio": 1.266,
+    "opticalScale": 1,
+    "collisionRadius": 0.343,
+    "collisionDimensions": [
+      0.75,
+      0.592
+    ],
+    "palette": [
+      "#E75C46",
+      "#D98BA3",
+      "#E9DDC8",
+      "#263334",
+      "#8DBDE0",
+      "#F3D36B",
+      "#3659DB",
+      "#A6B8BE",
+      "#AB98D9"
+    ],
+    "priority": 1,
+    "flexibility": 0.28
+  },
+  {
+    "id": "microphone",
+    "name": "Studio microphone",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/microphone.webp",
+    "aspectRatio": 0.573,
+    "opticalScale": 1,
+    "collisionRadius": 0.31,
+    "collisionDimensions": [
+      0.43,
+      0.75
+    ],
+    "palette": [
+      "#AB98D9",
+      "#3659DB",
+      "#367A78",
+      "#8DA66B",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "vinyl-record",
+    "name": "Vinyl record",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/vinyl-record.webp",
+    "aspectRatio": 0.949,
+    "opticalScale": 1,
+    "collisionRadius": 0.364,
+    "collisionDimensions": [
+      0.712,
+      0.75
+    ],
+    "palette": [
+      "#263334",
+      "#367A78",
+      "#E75C46",
+      "#F3D36B",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "speaker",
+    "name": "Studio speaker",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/speaker.webp",
+    "aspectRatio": 0.677,
+    "opticalScale": 1,
+    "collisionRadius": 0.327,
+    "collisionDimensions": [
+      0.508,
+      0.75
+    ],
+    "palette": [
+      "#367A78",
+      "#E9DDC8",
+      "#263334",
+      "#8DBDE0",
+      "#ED9748",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "cassette",
+    "name": "Cassette tape",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/cassette.webp",
+    "aspectRatio": 1.241,
+    "opticalScale": 1,
+    "collisionRadius": 0.345,
+    "collisionDimensions": [
+      0.75,
+      0.605
+    ],
+    "palette": [
+      "#AB98D9",
+      "#E9DDC8",
+      "#367A78",
+      "#F3D36B",
+      "#263334",
+      "#EDA58D"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "guitar",
+    "name": "Acoustic guitar",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/guitar.webp",
+    "aspectRatio": 0.561,
+    "opticalScale": 1.1,
+    "collisionRadius": 0.308,
+    "collisionDimensions": [
+      0.421,
+      0.75
+    ],
+    "palette": [
+      "#ED9748",
+      "#367A78",
+      "#263334",
+      "#E9DDC8",
+      "#845847",
+      "#D3AC86"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "film-roll",
+    "name": "35mm film roll",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/film-roll.webp",
+    "aspectRatio": 0.863,
+    "opticalScale": 1,
+    "collisionRadius": 0.353,
+    "collisionDimensions": [
+      0.647,
+      0.75
+    ],
+    "palette": [
+      "#263334",
+      "#A6B8BE",
+      "#F3D36B",
+      "#E75C46",
+      "#E9DDC8",
+      "#367A78"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "radio",
+    "name": "Portable radio",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/radio.webp",
+    "aspectRatio": 1.056,
+    "opticalScale": 1,
+    "collisionRadius": 0.364,
+    "collisionDimensions": [
+      0.75,
+      0.71
+    ],
+    "palette": [
+      "#E75C46",
+      "#367A78",
+      "#E9DDC8",
+      "#F3D36B",
+      "#ED9748",
+      "#A6B8BE"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "piano",
+    "name": "Upright piano",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/piano.webp",
+    "aspectRatio": 1.096,
+    "opticalScale": 1,
+    "collisionRadius": 0.359,
+    "collisionDimensions": [
+      0.75,
+      0.684
+    ],
+    "palette": [
+      "#367A78",
+      "#8DA66B",
+      "#E9DDC8",
+      "#263334",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "turntable",
+    "name": "Record turntable",
+    "category": "photo-and-music",
+    "material": "clay",
+    "path": "illustrations/photo-and-music/turntable.webp",
+    "aspectRatio": 1.628,
+    "opticalScale": 1,
+    "collisionRadius": 0.317,
+    "collisionDimensions": [
+      0.75,
+      0.461
+    ],
+    "palette": [
+      "#EDA58D",
+      "#E9DDC8",
+      "#367A78",
+      "#263334",
+      "#E75C46",
+      "#F3D36B",
+      "#ED9748"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "category": "food",
+    "material": "felt",
+    "path": "illustrations/food/strawberry.webp",
+    "aspectRatio": 0.85,
+    "opticalScale": 1,
+    "collisionRadius": 0.351,
+    "collisionDimensions": [
+      0.637,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#65824B",
+      "#367A78",
+      "#F3D36B"
+    ],
+    "priority": 1,
+    "flexibility": 0.68
+  },
+  {
+    "id": "coffee-cup",
+    "name": "Coffee cup",
+    "category": "food",
+    "material": "clay",
+    "path": "illustrations/food/coffee-cup.webp",
+    "aspectRatio": 1.021,
+    "opticalScale": 1,
+    "collisionRadius": 0.368,
+    "collisionDimensions": [
+      0.75,
+      0.734
+    ],
+    "palette": [
+      "#367A78",
+      "#845847",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "mushroom",
+    "name": "Sculptural mushroom",
+    "category": "food",
+    "material": "felt",
+    "path": "illustrations/food/mushroom.webp",
+    "aspectRatio": 0.968,
+    "opticalScale": 1,
+    "collisionRadius": 0.366,
+    "collisionDimensions": [
+      0.726,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado half",
+    "category": "food",
+    "material": "clay",
+    "path": "illustrations/food/avocado.webp",
+    "aspectRatio": 0.778,
+    "opticalScale": 1,
+    "collisionRadius": 0.341,
+    "collisionDimensions": [
+      0.584,
+      0.75
+    ],
+    "palette": [
+      "#65824B",
+      "#8DA66B",
+      "#F3D36B",
+      "#845847",
+      "#D3AC86"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "croissant",
+    "name": "Clay croissant",
+    "category": "food",
+    "material": "clay",
+    "path": "illustrations/food/croissant.webp",
+    "aspectRatio": 1.933,
+    "opticalScale": 1,
+    "collisionRadius": 0.3,
+    "collisionDimensions": [
+      0.75,
+      0.388
+    ],
+    "palette": [
+      "#ED9748",
+      "#F3D36B",
+      "#D3AC86"
+    ],
+    "priority": 1,
+    "flexibility": 0.28
+  },
+  {
+    "id": "orange",
+    "name": "Mandarin orange",
+    "category": "food",
+    "material": "clay",
+    "path": "illustrations/food/orange.webp",
+    "aspectRatio": 1.031,
+    "opticalScale": 1,
+    "collisionRadius": 0.366,
+    "collisionDimensions": [
+      0.75,
+      0.727
+    ],
+    "palette": [
+      "#ED9748",
+      "#F3D36B",
+      "#65824B",
+      "#8DA66B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "category": "food",
+    "material": "clay",
+    "path": "illustrations/food/banana.webp",
+    "aspectRatio": 1.183,
+    "opticalScale": 1,
+    "collisionRadius": 0.351,
+    "collisionDimensions": [
+      0.75,
+      0.634
+    ],
+    "palette": [
+      "#F3D36B",
+      "#D3AC86",
+      "#8DA66B",
+      "#845847"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "cherry",
+    "name": "Cherries",
+    "category": "food",
+    "material": "felt",
+    "path": "illustrations/food/cherry.webp",
+    "aspectRatio": 0.896,
+    "opticalScale": 1,
+    "collisionRadius": 0.357,
+    "collisionDimensions": [
+      0.672,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#845847",
+      "#65824B",
+      "#8DA66B"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "doughnut",
+    "name": "Embroidered doughnut",
+    "category": "food",
+    "material": "fabric",
+    "path": "illustrations/food/doughnut.webp",
+    "aspectRatio": 0.965,
+    "opticalScale": 1,
+    "collisionRadius": 0.366,
+    "collisionDimensions": [
+      0.724,
+      0.75
+    ],
+    "palette": [
+      "#D3AC86",
+      "#D98BA3",
+      "#E9DDC8",
+      "#367A78",
+      "#F3D36B"
+    ],
+    "priority": 1,
+    "flexibility": 0.83
+  },
+  {
+    "id": "ice-cream",
+    "name": "Ice cream cone",
+    "category": "food",
+    "material": "felt",
+    "path": "illustrations/food/ice-cream.webp",
+    "aspectRatio": 0.552,
+    "opticalScale": 1,
+    "collisionRadius": 0.306,
+    "collisionDimensions": [
+      0.414,
+      0.75
+    ],
+    "palette": [
+      "#D3AC86",
+      "#ED9748",
+      "#E9DDC8",
+      "#D98BA3",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "cactus",
+    "name": "Miniature cactus",
+    "category": "nature",
+    "material": "clay",
+    "path": "illustrations/nature/cactus.webp",
+    "aspectRatio": 0.661,
+    "opticalScale": 1,
+    "collisionRadius": 0.324,
+    "collisionDimensions": [
+      0.495,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#845847",
+      "#65824B",
+      "#367A78",
+      "#8DA66B",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/sunflower.webp",
+    "aspectRatio": 0.725,
+    "opticalScale": 1,
+    "collisionRadius": 0.334,
+    "collisionDimensions": [
+      0.544,
+      0.75
+    ],
+    "palette": [
+      "#65824B",
+      "#367A78",
+      "#8DA66B",
+      "#F3D36B",
+      "#845847",
+      "#D3AC86"
+    ],
+    "priority": 1,
+    "flexibility": 0.68
+  },
+  {
+    "id": "tulip",
+    "name": "Tulip",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/tulip.webp",
+    "aspectRatio": 0.686,
+    "opticalScale": 1,
+    "collisionRadius": 0.328,
+    "collisionDimensions": [
+      0.514,
+      0.75
+    ],
+    "palette": [
+      "#65824B",
+      "#8DA66B",
+      "#367A78",
+      "#D98BA3",
+      "#E75C46",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/butterfly.webp",
+    "aspectRatio": 1.251,
+    "opticalScale": 1,
+    "collisionRadius": 0.344,
+    "collisionDimensions": [
+      0.75,
+      0.599
+    ],
+    "palette": [
+      "#3659DB",
+      "#8DBDE0",
+      "#AB98D9",
+      "#E9DDC8",
+      "#F3D36B",
+      "#367A78",
+      "#D3AC86"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "seashell",
+    "name": "Sculptural seashell",
+    "category": "nature",
+    "material": "clay",
+    "path": "illustrations/nature/seashell.webp",
+    "aspectRatio": 1.17,
+    "opticalScale": 1,
+    "collisionRadius": 0.352,
+    "collisionDimensions": [
+      0.75,
+      0.641
+    ],
+    "palette": [
+      "#E75C46",
+      "#D98BA3",
+      "#D3AC86"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "cloud",
+    "name": "Soft sculptural cloud",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/cloud.webp",
+    "aspectRatio": 1.341,
+    "opticalScale": 1.11,
+    "collisionRadius": 0.337,
+    "collisionDimensions": [
+      0.75,
+      0.559
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#F3EBDA"
+    ],
+    "priority": 1,
+    "flexibility": 0.68
+  },
+  {
+    "id": "tree",
+    "name": "Miniature tree",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/tree.webp",
+    "aspectRatio": 0.753,
+    "opticalScale": 1,
+    "collisionRadius": 0.338,
+    "collisionDimensions": [
+      0.565,
+      0.75
+    ],
+    "palette": [
+      "#8DA66B",
+      "#845847",
+      "#367A78",
+      "#65824B",
+      "#E75C46",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "leaf",
+    "name": "Monstera leaf",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/leaf.webp",
+    "aspectRatio": 0.831,
+    "opticalScale": 1,
+    "collisionRadius": 0.349,
+    "collisionDimensions": [
+      0.623,
+      0.75
+    ],
+    "palette": [
+      "#65824B",
+      "#8DA66B",
+      "#367A78"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "rainbow",
+    "name": "Tufted rainbow",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/rainbow.webp",
+    "aspectRatio": 1.522,
+    "opticalScale": 1,
+    "collisionRadius": 0.323,
+    "collisionDimensions": [
+      0.75,
+      0.493
+    ],
+    "palette": [
+      "#E75C46",
+      "#F3D36B",
+      "#8DA66B",
+      "#8DBDE0",
+      "#AB98D9",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "daisy",
+    "name": "Felt daisy",
+    "category": "nature",
+    "material": "felt",
+    "path": "illustrations/nature/daisy.webp",
+    "aspectRatio": 0.718,
+    "opticalScale": 1,
+    "collisionRadius": 0.333,
+    "collisionDimensions": [
+      0.539,
+      0.75
+    ],
+    "palette": [
+      "#367A78",
+      "#8DA66B",
+      "#E9DDC8",
+      "#F3D36B",
+      "#ED9748"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "duck",
+    "name": "Felt duck",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/duck.webp",
+    "aspectRatio": 1.244,
+    "opticalScale": 1,
+    "collisionRadius": 0.345,
+    "collisionDimensions": [
+      0.75,
+      0.603
+    ],
+    "palette": [
+      "#F3D36B",
+      "#E75C46",
+      "#D3AC86",
+      "#263334",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "cat",
+    "name": "Needle-felt cat",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/cat.webp",
+    "aspectRatio": 0.864,
+    "opticalScale": 1,
+    "collisionRadius": 0.353,
+    "collisionDimensions": [
+      0.648,
+      0.75
+    ],
+    "palette": [
+      "#ED9748",
+      "#D98BA3",
+      "#E9DDC8",
+      "#845847",
+      "#263334"
+    ],
+    "priority": 1,
+    "flexibility": 0.68
+  },
+  {
+    "id": "rabbit",
+    "name": "Needle-felt rabbit",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/rabbit.webp",
+    "aspectRatio": 0.619,
+    "opticalScale": 1,
+    "collisionRadius": 0.317,
+    "collisionDimensions": [
+      0.464,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#D98BA3",
+      "#F3EBDA",
+      "#263334"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "penguin",
+    "name": "Needle-felt penguin",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/penguin.webp",
+    "aspectRatio": 0.658,
+    "opticalScale": 1,
+    "collisionRadius": 0.324,
+    "collisionDimensions": [
+      0.494,
+      0.75
+    ],
+    "palette": [
+      "#367A78",
+      "#E9DDC8",
+      "#ED9748",
+      "#263334",
+      "#F3EBDA"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "whale",
+    "name": "Needle-felt whale",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/whale.webp",
+    "aspectRatio": 1.682,
+    "opticalScale": 1,
+    "collisionRadius": 0.313,
+    "collisionDimensions": [
+      0.75,
+      0.446
+    ],
+    "palette": [
+      "#8DBDE0",
+      "#E9DDC8",
+      "#263334",
+      "#367A78"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "octopus",
+    "name": "Needle-felt octopus",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/octopus.webp",
+    "aspectRatio": 1.156,
+    "opticalScale": 1,
+    "collisionRadius": 0.353,
+    "collisionDimensions": [
+      0.75,
+      0.649
+    ],
+    "palette": [
+      "#AB98D9",
+      "#D98BA3",
+      "#263334",
+      "#E9DDC8",
+      "#367A78"
+    ],
+    "priority": 1,
+    "flexibility": 0.68
+  },
+  {
+    "id": "bear",
+    "name": "Needle-felt bear",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/bear.webp",
+    "aspectRatio": 0.644,
+    "opticalScale": 1,
+    "collisionRadius": 0.321,
+    "collisionDimensions": [
+      0.483,
+      0.75
+    ],
+    "palette": [
+      "#D3AC86",
+      "#E9DDC8",
+      "#263334",
+      "#845847"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "frog",
+    "name": "Needle-felt frog",
+    "category": "animals",
+    "material": "felt",
+    "path": "illustrations/animals/frog.webp",
+    "aspectRatio": 1.052,
+    "opticalScale": 1,
+    "collisionRadius": 0.364,
+    "collisionDimensions": [
+      0.75,
+      0.713
+    ],
+    "palette": [
+      "#8DA66B",
+      "#F3D36B",
+      "#E9DDC8",
+      "#65824B",
+      "#263334",
+      "#367A78"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "turtle",
+    "name": "Plush sea turtle",
+    "category": "animals",
+    "material": "fabric",
+    "path": "illustrations/animals/turtle.webp",
+    "aspectRatio": 1.453,
+    "opticalScale": 1,
+    "collisionRadius": 0.328,
+    "collisionDimensions": [
+      0.75,
+      0.516
+    ],
+    "palette": [
+      "#367A78",
+      "#8DA66B",
+      "#E9DDC8",
+      "#263334"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "snail",
+    "name": "Wool snail",
+    "category": "animals",
+    "material": "wool",
+    "path": "illustrations/animals/snail.webp",
+    "aspectRatio": 1.142,
+    "opticalScale": 1,
+    "collisionRadius": 0.355,
+    "collisionDimensions": [
+      0.75,
+      0.656
+    ],
+    "palette": [
+      "#8DA66B",
+      "#D98BA3",
+      "#E9DDC8",
+      "#263334",
+      "#367A78"
+    ],
+    "priority": 2,
+    "flexibility": 0.91
+  },
+  {
+    "id": "sunglasses",
+    "name": "Designer sunglasses",
+    "category": "everyday",
+    "material": "clay",
+    "path": "illustrations/everyday/sunglasses.webp",
+    "aspectRatio": 1.924,
+    "opticalScale": 1.09,
+    "collisionRadius": 0.3,
+    "collisionDimensions": [
+      0.75,
+      0.39
+    ],
+    "palette": [
+      "#3659DB",
+      "#D3AC86",
+      "#AB98D9"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "backpack",
+    "name": "Miniature backpack",
+    "category": "everyday",
+    "material": "fabric",
+    "path": "illustrations/everyday/backpack.webp",
+    "aspectRatio": 0.887,
+    "opticalScale": 1,
+    "collisionRadius": 0.356,
+    "collisionDimensions": [
+      0.665,
+      0.75
+    ],
+    "palette": [
+      "#3659DB",
+      "#AB98D9",
+      "#E9DDC8",
+      "#367A78",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "sneaker",
+    "name": "Colorful sneaker",
+    "category": "everyday",
+    "material": "fabric",
+    "path": "illustrations/everyday/sneaker.webp",
+    "aspectRatio": 1.789,
+    "opticalScale": 1.1,
+    "collisionRadius": 0.307,
+    "collisionDimensions": [
+      0.75,
+      0.419
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#E75C46",
+      "#AB98D9",
+      "#263334",
+      "#3659DB",
+      "#8DA66B"
+    ],
+    "priority": 1,
+    "flexibility": 0.83
+  },
+  {
+    "id": "umbrella",
+    "name": "Folded umbrella",
+    "category": "everyday",
+    "material": "fabric",
+    "path": "illustrations/everyday/umbrella.webp",
+    "aspectRatio": 0.94,
+    "opticalScale": 1.1,
+    "collisionRadius": 0.363,
+    "collisionDimensions": [
+      0.705,
+      0.75
+    ],
+    "palette": [
+      "#8DBDE0",
+      "#AB98D9",
+      "#367A78",
+      "#A6B8BE",
+      "#845847"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "water-bottle",
+    "name": "Reusable water bottle",
+    "category": "everyday",
+    "material": "clay",
+    "path": "illustrations/everyday/water-bottle.webp",
+    "aspectRatio": 0.446,
+    "opticalScale": 1,
+    "collisionRadius": 0.286,
+    "collisionDimensions": [
+      0.334,
+      0.75
+    ],
+    "palette": [
+      "#8DA66B",
+      "#367A78",
+      "#E9DDC8"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "alarm-clock",
+    "name": "Retro alarm clock",
+    "category": "everyday",
+    "material": "clay",
+    "path": "illustrations/everyday/alarm-clock.webp",
+    "aspectRatio": 0.845,
+    "opticalScale": 1,
+    "collisionRadius": 0.351,
+    "collisionDimensions": [
+      0.634,
+      0.75
+    ],
+    "palette": [
+      "#D98BA3",
+      "#E75C46",
+      "#E9DDC8",
+      "#A6B8BE",
+      "#845847",
+      "#367A78",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "wristwatch",
+    "name": "Analog wristwatch",
+    "category": "everyday",
+    "material": "clay",
+    "path": "illustrations/everyday/wristwatch.webp",
+    "aspectRatio": 0.617,
+    "opticalScale": 1,
+    "collisionRadius": 0.317,
+    "collisionDimensions": [
+      0.462,
+      0.75
+    ],
+    "palette": [
+      "#845847",
+      "#A6B8BE",
+      "#D3AC86",
+      "#E9DDC8",
+      "#F3D36B",
+      "#367A78",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "book",
+    "name": "Clothbound book",
+    "category": "everyday",
+    "material": "fabric",
+    "path": "illustrations/everyday/book.webp",
+    "aspectRatio": 0.836,
+    "opticalScale": 1,
+    "collisionRadius": 0.349,
+    "collisionDimensions": [
+      0.627,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#3659DB",
+      "#E75C46",
+      "#F3D36B",
+      "#8DBDE0"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "tote",
+    "name": "Stitched tote bag",
+    "category": "everyday",
+    "material": "fabric",
+    "path": "illustrations/everyday/tote.webp",
+    "aspectRatio": 0.718,
+    "opticalScale": 1,
+    "collisionRadius": 0.333,
+    "collisionDimensions": [
+      0.539,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#367A78",
+      "#8DA66B"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "cap",
+    "name": "Corduroy cap",
+    "category": "everyday",
+    "material": "fabric",
+    "path": "illustrations/everyday/cap.webp",
+    "aspectRatio": 1.155,
+    "opticalScale": 1,
+    "collisionRadius": 0.353,
+    "collisionDimensions": [
+      0.75,
+      0.65
+    ],
+    "palette": [
+      "#3659DB",
+      "#AB98D9",
+      "#E9DDC8",
+      "#8DBDE0"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "rocket",
+    "name": "Miniature rocket",
+    "category": "imagination",
+    "material": "fabric",
+    "path": "illustrations/imagination/rocket.webp",
+    "aspectRatio": 0.785,
+    "opticalScale": 1,
+    "collisionRadius": 0.342,
+    "collisionDimensions": [
+      0.589,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#E75C46",
+      "#3659DB",
+      "#8DBDE0",
+      "#AB98D9",
+      "#F3D36B",
+      "#EDA58D"
+    ],
+    "priority": 1,
+    "flexibility": 0.83
+  },
+  {
+    "id": "paper-plane",
+    "name": "Folded paper plane",
+    "category": "imagination",
+    "material": "fabric",
+    "path": "illustrations/imagination/paper-plane.webp",
+    "aspectRatio": 2.079,
+    "opticalScale": 1,
+    "collisionRadius": 0.293,
+    "collisionDimensions": [
+      0.75,
+      0.361
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#8DBDE0",
+      "#AB98D9"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "saturn",
+    "name": "Knitted Saturn",
+    "category": "imagination",
+    "material": "wool",
+    "path": "illustrations/imagination/saturn.webp",
+    "aspectRatio": 1.308,
+    "opticalScale": 1.04,
+    "collisionRadius": 0.34,
+    "collisionDimensions": [
+      0.75,
+      0.573
+    ],
+    "palette": [
+      "#F3D36B",
+      "#3659DB",
+      "#AB98D9",
+      "#D3AC86",
+      "#E9DDC8"
+    ],
+    "priority": 1,
+    "flexibility": 0.91
+  },
+  {
+    "id": "dinosaur",
+    "name": "Felt dinosaur",
+    "category": "imagination",
+    "material": "felt",
+    "path": "illustrations/imagination/dinosaur.webp",
+    "aspectRatio": 1.388,
+    "opticalScale": 1,
+    "collisionRadius": 0.333,
+    "collisionDimensions": [
+      0.75,
+      0.54
+    ],
+    "palette": [
+      "#8DA66B",
+      "#367A78",
+      "#F3D36B",
+      "#263334",
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "robot",
+    "name": "Miniature robot",
+    "category": "imagination",
+    "material": "clay",
+    "path": "illustrations/imagination/robot.webp",
+    "aspectRatio": 0.684,
+    "opticalScale": 1,
+    "collisionRadius": 0.328,
+    "collisionDimensions": [
+      0.513,
+      0.75
+    ],
+    "palette": [
+      "#8DBDE0",
+      "#E9DDC8",
+      "#263334",
+      "#8DA66B",
+      "#AB98D9",
+      "#E75C46",
+      "#367A78",
+      "#3659DB",
+      "#A6B8BE",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "moon",
+    "name": "Hand-shaped crescent",
+    "category": "imagination",
+    "material": "clay",
+    "path": "illustrations/imagination/moon.webp",
+    "aspectRatio": 0.804,
+    "opticalScale": 1,
+    "collisionRadius": 0.345,
+    "collisionDimensions": [
+      0.603,
+      0.75
+    ],
+    "palette": [
+      "#F3D36B",
+      "#D3AC86"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "star",
+    "name": "Clay five-point star",
+    "category": "imagination",
+    "material": "clay",
+    "path": "illustrations/imagination/star.webp",
+    "aspectRatio": 0.999,
+    "opticalScale": 1,
+    "collisionRadius": 0.37,
+    "collisionDimensions": [
+      0.749,
+      0.75
+    ],
+    "palette": [
+      "#F3D36B",
+      "#845847"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "astronaut",
+    "name": "Stitched astronaut",
+    "category": "imagination",
+    "material": "fabric",
+    "path": "illustrations/imagination/astronaut.webp",
+    "aspectRatio": 0.753,
+    "opticalScale": 1,
+    "collisionRadius": 0.338,
+    "collisionDimensions": [
+      0.565,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#8DBDE0",
+      "#3659DB",
+      "#E75C46",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "ufo",
+    "name": "Needle-felt UFO",
+    "category": "imagination",
+    "material": "felt",
+    "path": "illustrations/imagination/ufo.webp",
+    "aspectRatio": 1.711,
+    "opticalScale": 1,
+    "collisionRadius": 0.312,
+    "collisionDimensions": [
+      0.75,
+      0.438
+    ],
+    "palette": [
+      "#AB98D9",
+      "#3659DB",
+      "#8DBDE0",
+      "#E9DDC8",
+      "#EDA58D",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.68
+  },
+  {
+    "id": "hot-air-balloon",
+    "name": "Stitched hot-air balloon",
+    "category": "imagination",
+    "material": "fabric",
+    "path": "illustrations/imagination/hot-air-balloon.webp",
+    "aspectRatio": 0.633,
+    "opticalScale": 1,
+    "collisionRadius": 0.32,
+    "collisionDimensions": [
+      0.475,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#E9DDC8",
+      "#D98BA3",
+      "#D3AC86",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "wool-knot",
+    "name": "Wool knot",
+    "category": "abstract-art",
+    "material": "wool",
+    "path": "illustrations/abstract-art/wool-knot.webp",
+    "aspectRatio": 0.972,
+    "opticalScale": 1,
+    "collisionRadius": 0.367,
+    "collisionDimensions": [
+      0.729,
+      0.75
+    ],
+    "palette": [
+      "#367A78"
+    ],
+    "priority": 1,
+    "flexibility": 0.91
+  },
+  {
+    "id": "clay-spiral",
+    "name": "Clay spiral",
+    "category": "abstract-art",
+    "material": "clay",
+    "path": "illustrations/abstract-art/clay-spiral.webp",
+    "aspectRatio": 1.005,
+    "opticalScale": 1,
+    "collisionRadius": 0.369,
+    "collisionDimensions": [
+      0.75,
+      0.747
+    ],
+    "palette": [
+      "#E75C46"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "checkerboard-cube",
+    "name": "Checkerboard cube",
+    "category": "abstract-art",
+    "material": "fabric",
+    "path": "illustrations/abstract-art/checkerboard-cube.webp",
+    "aspectRatio": 0.954,
+    "opticalScale": 1,
+    "collisionRadius": 0.364,
+    "collisionDimensions": [
+      0.715,
+      0.75
+    ],
+    "palette": [
+      "#E9DDC8",
+      "#3659DB"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "twisted-ribbon",
+    "name": "Twisted ribbon",
+    "category": "abstract-art",
+    "material": "fabric",
+    "path": "illustrations/abstract-art/twisted-ribbon.webp",
+    "aspectRatio": 1.158,
+    "opticalScale": 1,
+    "collisionRadius": 0.353,
+    "collisionDimensions": [
+      0.75,
+      0.648
+    ],
+    "palette": [
+      "#D98BA3"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "soft-arch",
+    "name": "Soft arch",
+    "category": "abstract-art",
+    "material": "fabric",
+    "path": "illustrations/abstract-art/soft-arch.webp",
+    "aspectRatio": 0.917,
+    "opticalScale": 1,
+    "collisionRadius": 0.36,
+    "collisionDimensions": [
+      0.688,
+      0.75
+    ],
+    "palette": [
+      "#E75C46",
+      "#D98BA3",
+      "#E9DDC8",
+      "#D3AC86",
+      "#3659DB"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "inflated-star",
+    "name": "Inflated star",
+    "category": "abstract-art",
+    "material": "fabric",
+    "path": "illustrations/abstract-art/inflated-star.webp",
+    "aspectRatio": 0.961,
+    "opticalScale": 1,
+    "collisionRadius": 0.365,
+    "collisionDimensions": [
+      0.721,
+      0.75
+    ],
+    "palette": [
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "ceramic-blob",
+    "name": "Ceramic blob",
+    "category": "abstract-art",
+    "material": "clay",
+    "path": "illustrations/abstract-art/ceramic-blob.webp",
+    "aspectRatio": 1.064,
+    "opticalScale": 1,
+    "collisionRadius": 0.363,
+    "collisionDimensions": [
+      0.75,
+      0.705
+    ],
+    "palette": [
+      "#AB98D9",
+      "#3659DB",
+      "#D98BA3",
+      "#8DBDE0"
+    ],
+    "priority": 2,
+    "flexibility": 0.28
+  },
+  {
+    "id": "knitted-heart",
+    "name": "Knitted heart",
+    "category": "abstract-art",
+    "material": "wool",
+    "path": "illustrations/abstract-art/knitted-heart.webp",
+    "aspectRatio": 1.161,
+    "opticalScale": 1,
+    "collisionRadius": 0.353,
+    "collisionDimensions": [
+      0.75,
+      0.646
+    ],
+    "palette": [
+      "#E75C46",
+      "#D98BA3"
+    ],
+    "priority": 1,
+    "flexibility": 0.91
+  },
+  {
+    "id": "fabric-flower",
+    "name": "Fabric flower",
+    "category": "abstract-art",
+    "material": "fabric",
+    "path": "illustrations/abstract-art/fabric-flower.webp",
+    "aspectRatio": 0.938,
+    "opticalScale": 1,
+    "collisionRadius": 0.362,
+    "collisionDimensions": [
+      0.703,
+      0.75
+    ],
+    "palette": [
+      "#8DBDE0",
+      "#E9DDC8",
+      "#AB98D9",
+      "#F3D36B",
+      "#ED9748"
+    ],
+    "priority": 2,
+    "flexibility": 0.83
+  },
+  {
+    "id": "woven-sphere",
+    "name": "Woven sphere",
+    "category": "abstract-art",
+    "material": "wool",
+    "path": "illustrations/abstract-art/woven-sphere.webp",
+    "aspectRatio": 1.014,
+    "opticalScale": 1,
+    "collisionRadius": 0.368,
+    "collisionDimensions": [
+      0.75,
+      0.74
+    ],
+    "palette": [
+      "#367A78",
+      "#E9DDC8",
+      "#8DA66B",
+      "#F3D36B"
+    ],
+    "priority": 2,
+    "flexibility": 0.91
+  }
+]
